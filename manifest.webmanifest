@@ -1,0 +1,15 @@
+{
+  "name": "Magazyn",
+  "short_name": "Magazyn",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAH1JREFUeNrs0TEOgDAQRNE/0yq1m0m2gL0Qk4i0m0cY7o8k1mHqg8z8AAAAAAAAAAAAAAAAAAAAAAADgqZ0dYqv9o1b0xw0dY4f7YcQy0uQm8m7mWm3m2cK1rQm0m2mZ8gG8c2b1b2k9o9wIMABtqB9bYq0VQAAAABJRU5ErkJggg==",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
